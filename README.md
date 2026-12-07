@@ -4,6 +4,9 @@
 
 [![CI](https://github.com/hammy229/meddata-escrow/actions/workflows/ci.yml/badge.svg)](https://github.com/hammy229/meddata-escrow/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![Hackathon: PayPal AI Hackathon 2026](https://img.shields.io/badge/hackathon-PayPal%20AI%20Hackathon%202026-orange.svg)](https://www.youtube.com/watch?v=RWKwjd5Zat0)
+
+> **Hackathon project:** built for the PayPal AI Hackathon (November 2026), on PayPal escrow and Amazon Bedrock.
 
 **Links:** [Demo video](https://www.youtube.com/watch?v=RWKwjd5Zat0) · [Live demo](https://meddata-escrow.onrender.com/demo) · [Evals](docs/evals.md) · [Architecture](docs/architecture.md) · [PayPal escrow flow](docs/paypal-flow.md) · [API](docs/api.md) · [Privacy](docs/privacy.md) · [Arham Doshi](https://arhamdoshi.dev) · [LinkedIn](https://linkedin.com/in/arhamdoshi)
 
